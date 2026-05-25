@@ -1,0 +1,6 @@
+data/
+ecommerce-api
+.env
+*.db
+*.db-wal
+*.db-shm
