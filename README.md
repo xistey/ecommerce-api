@@ -1,6 +1,10 @@
 # E-commerce API
 
-A RESTful e-commerce API built with Go and SQLite.
+A RESTful e-commerce API built with Go and SQLite. Clean architecture, minimal dependencies and CORS enabled.
+
+![Stars](https://img.shields.io/github/stars/ayuwr/ecommerce-api?style=for-the-badge&color=000000&logo=github)
+![Language](https://img.shields.io/github/languages/top/ayuwr/ecommerce-api?style=for-the-badge&color=000000)
+![License](https://img.shields.io/badge/license-MIT-000000?style=for-the-badge)
 
 ## Features
 
@@ -14,25 +18,28 @@ A RESTful e-commerce API built with Go and SQLite.
 
 | Method | Path           | Description        |
 |--------|---------------|--------------------|
-| GET    | /products     | List all products  |
-| POST   | /products     | Create a product   |
-| GET    | /products/:id | Get a product      |
+| GET    | `/products`     | List all products  |
+| POST   | `/products`     | Create a product   |
+| GET    | `/products/:id` | Get a product      |
+| PUT    | `/products/:id` | Update a product   |
+| DELETE | `/products/:id` | Delete a product   |
+| GET    | `/orders`       | List all orders    |
+| POST   | `/orders`       | Create an order    |
 
-## Usage
+## Getting Started
 
 ```bash
 go mod tidy
-go run cmd/server/main.go
+go run main.go
 ```
 
-## Example
+The API will be available at `http://localhost:8080`.
 
-```bash
-curl http://localhost:3003/products
-curl -X POST http://localhost:3003/products \
-  -H "Content-Type: application/json" \
-  -d '{"name":"Notebook","price":3500.00,"stock":10}'
-```
+## Tech Stack
+
+- Go
+- SQLite
+- net/http (stdlib)
 
 ## License
 
